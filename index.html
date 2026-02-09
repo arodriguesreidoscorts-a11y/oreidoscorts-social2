@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Teste GitHub Pages - Funcionando!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0066cc, #0033aa);
+            color: white;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px;
+            transition: background 0.3s ease;
+        }
+        
+        body.success-bg {
+            background: linear-gradient(135deg, #00aa00, #006600);
+        }
+        
+        header {
+            padding: 40px 20px 20px;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        .button-section {
+            padding: 20px;
+        }
+        
+        button {
+            padding: 15px 40px;
+            font-size: 1.1em;
+            background-color: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+        
+        button:hover {
+            background-color: rgba(255, 255, 255, 0.4);
+            transform: scale(1.05);
+        }
+        
+        button:active {
+            transform: scale(0.95);
+        }
+        
+        .list-section {
+            padding: 20px;
+        }
+        
+        ul {
+            list-style: none;
+            display: inline-block;
+            text-align: left;
+        }
+        
+        li {
+            padding: 10px 20px;
+            margin: 8px 0;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-left: 4px solid white;
+            border-radius: 4px;
+            font-size: 1.1em;
+        }
+        
+        footer {
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.2);
+            font-size: 0.9em;
+            border-top: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            button {
+                padding: 12px 30px;
+                font-size: 1em;
+            }
+            
+            li {
+                padding: 8px 15px;
+                font-size: 1em;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.5em;
+            }
+            
+            body {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu Teste GitHub Pages - Funcionando!</h1>
+    </header>
+    
+    <div class="content">
+        <div class="button-section">
+            <button onclick="testarPagina()">Testar Página</button>
+        </div>
+        
+        <div class="list-section">
+            <ul>
+                <li>✓ GitHub Pages ativo</li>
+                <li>✓ HTML/JS funcionando</li>
+                <li>✓ Sem erros</li>
+            </ul>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Criado em 2026 por arodriguesreidoscorts-a11y</p>
+    </footer>
+    
+    <script>
+        // Log ao carregar a página
+        console.log("Site carregado perfeitamente");
+        
+        function testarPagina() {
+            // Mudar cor de fundo para verde
+            document.body.classList.add('success-bg');
+            
+            // Mostrar alert
+            alert("Página carregada com sucesso! Teste OK.");
+            
+            // Log no console
+            console.log("Página carregada com sucesso! Teste OK.");
+        }
+        
+        // Log ao evento de load
+        window.addEventListener('load', function() {
+            console.log("Site carregado perfeitamente");
+        });
+    </script>
+</body>
+</html>
